@@ -8,9 +8,20 @@ La carte **trouve toute seule** ton installation **Zendure** (SolarFlow, Hyper�
 |---|---|
 | ![Zendure](images/zendure.jpg) | ![Izypower](images/izypower.jpg) |
 
+## Deux vues
+
+La carte contient la **Maison** et la **Ville Éco** de tazzdel. Sur smartphone et tablette, glisse le doigt vers la gauche ou la droite ; sur ordinateur, clique sur la flèche sur le côté. La Ville Éco reprend les capteurs de la Maison et affiche jusqu'à 4 batteries.
+
+```yaml
+show_city: true          # false = Maison seule
+city_title: Mon énergie  # facultatif
+```
+
 ## Installation
 
-**HACS** : Dépôts personnalisés → `https://github.com/Biwaire/Tazzdel-Biwaire-maison-auto-card` (type *Dashboard*) → Télécharger.
+**Home Assistant 2026.11 ou plus récent** : Paramètres → Marketplace → Ajouter depuis un lien → `https://github.com/Biwaire/Tazzdel-Biwaire-maison-auto-card`.
+
+**Home Assistant 2026.10 ou plus ancien** : HACS → Dépôts personnalisés → même lien (type *Dashboard*) → Télécharger.
 
 **Manuelle** : copie `dist/tazzdel-biwaire-maison-auto-card.js` dans `/config/www/`, puis ajoute la ressource `/local/tazzdel-biwaire-maison-auto-card.js` (type *Module JavaScript*).
 
