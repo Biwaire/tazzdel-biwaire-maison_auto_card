@@ -10,6 +10,8 @@ La carte **trouve toute seule** ton installation **Zendure** (SolarFlow, Hyper�
 
 ## Deux vues
 
+![Ville Éco](images/ville-eco.jpg)
+
 La carte contient la **Maison** et la **Ville Éco** de tazzdel. Sur smartphone et tablette, glisse le doigt vers la gauche ou la droite ; sur ordinateur, clique sur la flèche sur le côté. La Ville Éco reprend les capteurs de la Maison et affiche jusqu'à 4 batteries.
 
 ```yaml
